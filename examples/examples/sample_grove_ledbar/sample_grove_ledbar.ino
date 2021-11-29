@@ -1,51 +1,61 @@
 /*
-Grove LED Bar - Basic Control Example
-This example will show you how to use the setBits() function of this library.
-Set any combination of LEDs using 10 bits.
-Least significant bit controls the first LED.
+Grove LED Bar - Control Single LED Example
+This example will show you how to use the setLed() function of this library.
+There are 10 LEDs in the Grove LED Bar.
+Use this method to set a single LED.
 
-The setBits() function sets the current state, one bit for each LED.
-First 10 bits from the right control the 10 LEDs.
-
-eg. 0b00000jihgfedcba
-a = LED 1, b = LED 2, c = LED 3, etc.
-
-dec    hex     binary
-0    = 0x0   = 0b000000000000000 = all LEDs off
-5    = 0x05  = 0b000000000000101 = LEDs 1 and 3 on, all others off
-341  = 0x155 = 0b000000101010101 = LEDs 1,3,5,7,9 on, 2,4,6,8,10 off
-1023 = 0x3ff = 0b000001111111111 = all LEDs on
-                      |        |
-                      10       1
-
-The bits >10 are ignored, shown here as x: 0bxxxxx0000000000
+Syntax setLed(led, state)
+led (1-10)
+state (0=off, 1=on)
 */
 
 #include <Grove_LED_Bar.h>
 
-const int LEDBAR_CLOCK  = 9;
-const int LEDBAR_DATA   = 8;
-
-Grove_LED_Bar bar(LEDBAR_CLOCK, LEDBAR_DATA, 0);  // Clock pin, Data pin, Orientation
-
-int state_led[10]   = {0};
-//int state_led[10]   = {1,1,1,1,1,0,0,0,0,0};
-int no_led[10]      = {0,1,2,3,4,5,6,7,8,9};
-uint32_t base_led   = 0b000000000000001;
-
-uint32_t value_led  = 0b000000000000000;
-
-int i;
+Grove_LED_Bar bar(9, 8, 0);  // Clock pin, Data pin, Orientation
 
 void setup()
 {
-  bar.begin();  
+  // nothing to initialize
+  bar.begin();
 }
 
 void loop()
 {
-  for(i=0; i<=9; i++)
-    value_led = value_led | (base_led*state_led[i]) << no_led[i];
+  // Set LED 3 on
+  bar.setLed(3, 1);
+  delay(500);
 
-  bar.setBits(value_led);
+  // Set LED 5 on
+  bar.setLed(5, 1);
+  delay(500);
+
+  // Set LED 7 on
+  bar.setLed(7, 1);
+  delay(500);
+
+  // Set LED 3 off
+  bar.setLed(3, 0);
+  delay(500);
+
+  // Set LED 5 off
+  bar.setLed(5, 0);
+  delay(500);
+
+  // Set LED 7 off
+  bar.setLed(7, 0);
+  delay(500);
+
+  // Turn all LEDs on
+  for (int i = 1; i <= 10; i++)
+  {
+    bar.setLed(i, 1);
+    delay(500);
+  }
+
+  // Turn all LEDs off
+  for (int i = 1; i <= 10; i++)
+  {
+    bar.setLed(i, 0);
+    delay(500);
+  }
 }
