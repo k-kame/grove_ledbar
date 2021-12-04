@@ -2,9 +2,6 @@
 	"folders": [
 		{
 			"path": "."
-		},
-		{
-			"path": "../REF_ArduinoLIB/ros_mc331crctl"
 		}
 	],
 	"settings": {}

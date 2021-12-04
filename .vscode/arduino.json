@@ -1,6 +1,6 @@
 {
     "port": "/dev/ttyACM0",
     "board": "OpenCR:OpenCR:OpenCR",
-    "sketch": "examples/examples/sample_node_grove_ledbar/sample_node_grove_ledbar.ino",
+    "sketch": "examples/sample_node_grove_ledbar/sample_node_grove_ledbar.ino",
     "programmer": "OpenCR:dfu_util"
 }
