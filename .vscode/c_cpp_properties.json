@@ -3,7 +3,7 @@
     "configurations": [
         {
             "name": "Arduino",
-            "compilerPath": "/home/k-kame/.arduino15/packages/OpenCR/tools/opencr_gcc/5.4.0-2016q2/bin/arm-none-eabi-g++",
+            "compilerPath": "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\tools\\opencr_gcc\\5.4.0-2016q2\\bin\\arm-none-eabi-g++",
             "compilerArgs": [
                 "-std=gnu++11",
                 "-mfloat-abi=softfp",
@@ -12,26 +12,26 @@
             ],
             "intelliSenseMode": "gcc-x64",
             "includePath": [
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/variants/OpenCR/bsp/opencr",
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/variants/OpenCR/bsp/opencr/include",
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/variants/OpenCR/hw",
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/variants/OpenCR/hw/driver",
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/variants/OpenCR/hw/usb_cdc",
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/variants/OpenCR/lib/STM32F7xx_HAL_Driver/Inc/",
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/variants/OpenCR/",
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/cores/arduino",
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/variants/OpenCR",
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/libraries/turtlebot3_ros_lib",
-                "/home/k-kame/Arduino/libraries/Grove_LED_Bar",
-                "/home/k-kame/.arduino15/packages/OpenCR/tools/opencr_gcc/5.4.0-2016q2/arm-none-eabi/include/c++/5.4.1",
-                "/home/k-kame/.arduino15/packages/OpenCR/tools/opencr_gcc/5.4.0-2016q2/arm-none-eabi/include/c++/5.4.1/arm-none-eabi",
-                "/home/k-kame/.arduino15/packages/OpenCR/tools/opencr_gcc/5.4.0-2016q2/arm-none-eabi/include/c++/5.4.1/backward",
-                "/home/k-kame/.arduino15/packages/OpenCR/tools/opencr_gcc/5.4.0-2016q2/lib/gcc/arm-none-eabi/5.4.1/include",
-                "/home/k-kame/.arduino15/packages/OpenCR/tools/opencr_gcc/5.4.0-2016q2/lib/gcc/arm-none-eabi/5.4.1/include-fixed",
-                "/home/k-kame/.arduino15/packages/OpenCR/tools/opencr_gcc/5.4.0-2016q2/arm-none-eabi/include"
+                "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\hardware\\OpenCR\\1.4.18\\variants\\OpenCR\\bsp\\opencr",
+                "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\hardware\\OpenCR\\1.4.18\\variants\\OpenCR\\bsp\\opencr\\include",
+                "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\hardware\\OpenCR\\1.4.18\\variants\\OpenCR\\hw",
+                "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\hardware\\OpenCR\\1.4.18\\variants\\OpenCR\\hw\\driver",
+                "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\hardware\\OpenCR\\1.4.18\\variants\\OpenCR\\hw\\usb_cdc",
+                "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\hardware\\OpenCR\\1.4.18\\variants\\OpenCR\\lib\\STM32F7xx_HAL_Driver\\Inc\\",
+                "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\hardware\\OpenCR\\1.4.18\\variants\\OpenCR\\",
+                "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\hardware\\OpenCR\\1.4.18\\cores\\arduino",
+                "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\hardware\\OpenCR\\1.4.18\\variants\\OpenCR",
+                "C:\\Users\\k_kame\\Documents\\Arduino\\libraries\\ros_lib",
+                "C:\\Users\\k_kame\\Documents\\Arduino\\libraries\\arduino_617495",
+                "c:\\users\\k_kame\\appdata\\local\\arduino15\\packages\\opencr\\tools\\opencr_gcc\\5.4.0-2016q2\\arm-none-eabi\\include\\c++\\5.4.1",
+                "c:\\users\\k_kame\\appdata\\local\\arduino15\\packages\\opencr\\tools\\opencr_gcc\\5.4.0-2016q2\\arm-none-eabi\\include\\c++\\5.4.1\\arm-none-eabi",
+                "c:\\users\\k_kame\\appdata\\local\\arduino15\\packages\\opencr\\tools\\opencr_gcc\\5.4.0-2016q2\\arm-none-eabi\\include\\c++\\5.4.1\\backward",
+                "c:\\users\\k_kame\\appdata\\local\\arduino15\\packages\\opencr\\tools\\opencr_gcc\\5.4.0-2016q2\\lib\\gcc\\arm-none-eabi\\5.4.1\\include",
+                "c:\\users\\k_kame\\appdata\\local\\arduino15\\packages\\opencr\\tools\\opencr_gcc\\5.4.0-2016q2\\lib\\gcc\\arm-none-eabi\\5.4.1\\include-fixed",
+                "c:\\users\\k_kame\\appdata\\local\\arduino15\\packages\\opencr\\tools\\opencr_gcc\\5.4.0-2016q2\\arm-none-eabi\\include"
             ],
             "forcedInclude": [
-                "/home/k-kame/.arduino15/packages/OpenCR/hardware/OpenCR/1.4.18/cores/arduino/Arduino.h"
+                "C:\\Users\\k_kame\\AppData\\Local\\Arduino15\\packages\\OpenCR\\hardware\\OpenCR\\1.4.18\\cores\\arduino\\Arduino.h"
             ],
             "cStandard": "c11",
             "cppStandard": "c++11",
@@ -39,7 +39,7 @@
                 "DEBUG_LEVEL=DEBUG_NONE",
                 "BOARD_OpenCR",
                 "F_CPU=216000000L",
-                "ARDUINO=10815",
+                "ARDUINO=10816",
                 "ARDUINO_OpenCR",
                 "ARDUINO_ARCH_OPENCR",
                 "STM32F746xx",
