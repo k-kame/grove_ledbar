@@ -2,7 +2,7 @@
 #include <std_msgs/Int32MultiArray.h>
 #include <Grove_LED_Bar.h> // install farm from arduino library menu
 
-Grove_LED_Bar bar(9, 8, 0);  // Clock pin, Data pin, Orientation
+Grove_LED_Bar bar(8, 7, 0);  // Clock pin, Data pin, Orientation
 
 ros::NodeHandle nh; // node handle の生成
 
