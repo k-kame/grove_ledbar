@@ -11,7 +11,7 @@ state (0=off, 1=on)
 
 #include <Grove_LED_Bar.h>
 
-Grove_LED_Bar bar(9, 8, 0);  // Clock pin, Data pin, Orientation
+Grove_LED_Bar bar(8, 7, 0);  // Clock pin, Data pin, Orientation
 
 void setup()
 {

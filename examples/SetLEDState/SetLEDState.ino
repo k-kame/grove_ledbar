@@ -1,7 +1,7 @@
 #include <Grove_LED_Bar.h>
 
-const int LEDBAR_CLOCK  = 9;
-const int LEDBAR_DATA   = 8;
+const int LEDBAR_CLOCK  = 8;
+const int LEDBAR_DATA   = 7;
 
 Grove_LED_Bar bar(LEDBAR_CLOCK, LEDBAR_DATA, 0);  // Clock pin, Data pin, Orientation
 
