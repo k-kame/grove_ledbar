@@ -1,6 +1,6 @@
 {
-    "port": "COM3",
+    "port": "/dev/ttyACM0",
     "board": "OpenCR:OpenCR:OpenCR",
-    "sketch": "examples\\sample_farm_grove_ledbar\\sample_farm_grove_ledbar.ino",
+    "sketch": "examples/Level/Level.ino",
     "programmer": "OpenCR:dfu_util"
 }
