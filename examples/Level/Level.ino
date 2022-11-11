@@ -11,7 +11,7 @@ Syntax setLevel(level)
 
 #include <Grove_LED_Bar.h>
 
-Grove_LED_Bar bar(8, 7, 0);  // Clock pin, Data pin, Orientation
+Grove_LED_Bar bar(3, 2, 0);  // Clock pin, Data pin, Orientation
 
 void setup()
 {
