@@ -23,7 +23,7 @@ The bits >10 are ignored, shown here as x: 0bxxxxx0000000000
 
 #include <Grove_LED_Bar.h>
 
-Grove_LED_Bar bar(8, 7, 0);  // Clock pin, Data pin, Orientation
+Grove_LED_Bar bar(3, 2, 0);  // Clock pin, Data pin, Orientation
 
 void setup()
 {
